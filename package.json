@@ -2,10 +2,10 @@
   "name": "@donkeyclip/motorcortex-cesium",
   "version": "1.0.0",
   "description": "CesiumJS 3D globe plugin for MotorCortex",
-  "main": "dist/motorcortex-cesium.cjs.js",
-  "module": "dist/motorcortex-cesium.esm.js",
-  "browser": "dist/motorcortex-cesium.umd.js",
+  "main": "src/index.js",
+  "module": "src/index.js",
   "files": [
+    "src",
     "dist"
   ],
   "author": "Donkeyclip (donkeyclip.com) <opensource@donkeyclip.com>",
